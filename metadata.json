@@ -1,0 +1,6 @@
+{
+  "name": "PBTI 装机玩家人格测试",
+  "description": "回答24道精心设计的有梗选择题，测测你的装机人格，实时通过AI联网获取最前沿的电脑配置推荐！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
